@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Fancy animated background */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 320px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    width: 80%;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    background: #ff7e5f;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#result { margin-top: 20px; line-height: 1.6; }
+.error { color: #ffeb3b; font-weight: bold; }
